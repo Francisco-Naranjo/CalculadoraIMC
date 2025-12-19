@@ -1,0 +1,7 @@
+{
+  "name": "CalculadoraIMC",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
